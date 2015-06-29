@@ -6,6 +6,6 @@
 * [Function Generation](https://drive.google.com/file/d/0B0VsZXsMkZJDS182U1RLOHpONk0/view?usp=sharing)
 * [Vector Field Generation](https://drive.google.com/file/d/0B0VsZXsMkZJDTmlNcUZRQWdjYWs/view?usp=sharing)
 
-# Entirety
+# Project Wide
 * [Class-Responsibilities-Collaboration-Diagram](https://drive.google.com/file/d/0B0VsZXsMkZJDRGFvbl80VndBYWs/view?usp=sharing)
 * [Class-Diagram](https://drive.google.com/file/d/0B0VsZXsMkZJDbE5SdHZzSWR3eEU/view?usp=sharing)
